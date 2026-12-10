@@ -1,0 +1,8 @@
+# g2yf-b43bfe
+*.lock.bak
+*.tsbuildinfo
+.DS_Store
+vendor/
+*.log
+*.exe
+# dnyk-c057
